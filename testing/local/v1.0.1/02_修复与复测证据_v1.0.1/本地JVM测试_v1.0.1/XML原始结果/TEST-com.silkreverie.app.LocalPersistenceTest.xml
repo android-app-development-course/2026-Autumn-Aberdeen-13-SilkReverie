@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.silkreverie.app.LocalPersistenceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-18T17:23:12.631Z" hostname="LAPTOP-H0GQMFHD" time="0.682">
+  <properties/>
+  <testcase name="cartSelectionAndQuantityChangesArePersisted" classname="com.silkreverie.app.LocalPersistenceTest" time="0.169"/>
+  <testcase name="submittedOrderAndCartRemovalSurviveRecreation" classname="com.silkreverie.app.LocalPersistenceTest" time="0.144"/>
+  <testcase name="fittingSelectionAndRecordSurviveRecreation" classname="com.silkreverie.app.LocalPersistenceTest" time="0.142"/>
+  <testcase name="cartAndAddressSurviveViewModelRecreation" classname="com.silkreverie.app.LocalPersistenceTest" time="0.122"/>
+  <testcase name="malformedLocalDataFallsBackToEmptyState" classname="com.silkreverie.app.LocalPersistenceTest" time="0.105"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.silkreverie.app.UiScreenshotTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-18T17:23:13.494Z" hostname="LAPTOP-H0GQMFHD" time="29.29">
+  <properties/>
+  <testcase name="detail" classname="com.silkreverie.app.UiScreenshotTest" time="20.785"/>
+  <testcase name="orders" classname="com.silkreverie.app.UiScreenshotTest" time="0.641"/>
+  <testcase name="result" classname="com.silkreverie.app.UiScreenshotTest" time="0.429"/>
+  <testcase name="fitting" classname="com.silkreverie.app.UiScreenshotTest" time="0.76"/>
+  <testcase name="register" classname="com.silkreverie.app.UiScreenshotTest" time="0.842"/>
+  <testcase name="sku" classname="com.silkreverie.app.UiScreenshotTest" time="2.103"/>
+  <testcase name="cart" classname="com.silkreverie.app.UiScreenshotTest" time="0.599"/>
+  <testcase name="home" classname="com.silkreverie.app.UiScreenshotTest" time="0.691"/>
+  <testcase name="pick" classname="com.silkreverie.app.UiScreenshotTest" time="0.472"/>
+  <testcase name="shop" classname="com.silkreverie.app.UiScreenshotTest" time="0.446"/>
+  <testcase name="login" classname="com.silkreverie.app.UiScreenshotTest" time="0.393"/>
+  <testcase name="generating" classname="com.silkreverie.app.UiScreenshotTest" time="0.467"/>
+  <testcase name="records" classname="com.silkreverie.app.UiScreenshotTest" time="0.304"/>
+  <testcase name="checkout" classname="com.silkreverie.app.UiScreenshotTest" time="0.355"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

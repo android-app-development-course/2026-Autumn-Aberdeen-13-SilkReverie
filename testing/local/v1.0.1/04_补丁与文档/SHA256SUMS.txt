@@ -1,0 +1,8 @@
+﻿159c3b691be94a6305b43823e46f0846a1c86816999a9d0bb0fb04d3b7cb58b7  18182280  第三阶段本机补充验证\03_APK_v1.0.1\云漾焕纱-v1.0.1-debug.apk
+aa4d2c4b23d6c56f203221966d2cf7fcfc0c548426996b83ac36827ac48c0f7a  1036717  第三阶段本机补充验证\03_APK_v1.0.1\云漾焕纱-v1.0.1-androidTest.apk
+f63ed757d79b9ecb00bd7942ff1f7fc103971b929fdd4a28ebe8c753d04ba71d  1184544  第三阶段本机补充验证\05_Source_v1.0.1\云漾焕纱-AndroidStudio工程-v1.0.1.zip
+7eb05383509f9423c87d24792d1ae9060b57e3fb0cb08738675830091ddc6466  7573  第三阶段本机补充验证\04_补丁与文档\v1.0.1-from-v1.0.0.patch
+ccd8e916f9bc32ec64c403fcb20739842bb030ce28974e22e19abc3141d89cbe  18182280  云漾焕纱-第三阶段组内交接\02_APK\云漾焕纱-v1.0.0-debug.apk
+e2b1b6abc1525c9eac4b1d568ac49b196f14d2c63ea1ccc9c394c965b5363776  1033479  云漾焕纱-第三阶段组内交接\02_APK\云漾焕纱-v1.0.0-androidTest.apk
+dcbc7050e4d236a1fb33c813fb3011bb1b3120e4dfd50ece91074ca08bba1c2d  1183540  云漾焕纱-第三阶段组内交接\01_Source\云漾焕纱-AndroidStudio工程-v1.0.0.zip
+e858f4e3113c9f8749f26b18c5565761c294da2d02973b894c9165cb9b920b6e  24936605  云漾焕纱-第三阶段组内交接.zip

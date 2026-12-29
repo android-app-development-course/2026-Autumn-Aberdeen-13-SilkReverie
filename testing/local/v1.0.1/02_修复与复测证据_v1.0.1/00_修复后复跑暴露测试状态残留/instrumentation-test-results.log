@@ -1,0 +1,81 @@
+INSTRUMENTATION_STATUS: class=com.silkreverie.app.CoreFlowInstrumentedTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.silkreverie.app.CoreFlowInstrumentedTest:
+INSTRUMENTATION_STATUS: test=registerLoginAddToCartAndSubmitOrder
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.silkreverie.app.CoreFlowInstrumentedTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Failed: assertExists.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + EditableText contains '演示订单 · 未支付' (ignoreCase: false))
+Nodes found:
+1) Node #469 at (l=781.0, t=300.0, r=1022.0, b=345.0)px
+Text = '[演示订单 · 未支付]'
+Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+Has 7 siblings
+2) Node #477 at (l=781.0, t=648.0, r=1022.0, b=693.0)px
+Text = '[演示订单 · 未支付]'
+Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+Has 7 siblings
+
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists(SemanticsNodeInteraction.kt:125)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists$default(SemanticsNodeInteraction.kt:124)
+at com.silkreverie.app.CoreFlowInstrumentedTest.registerLoginAddToCartAndSubmitOrder(CoreFlowInstrumentedTest.kt:39)
+
+INSTRUMENTATION_STATUS: stream=
+Error in registerLoginAddToCartAndSubmitOrder(com.silkreverie.app.CoreFlowInstrumentedTest):
+java.lang.AssertionError: Failed: assertExists.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + EditableText contains '演示订单 · 未支付' (ignoreCase: false))
+Nodes found:
+1) Node #469 at (l=781.0, t=300.0, r=1022.0, b=345.0)px
+Text = '[演示订单 · 未支付]'
+Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+Has 7 siblings
+2) Node #477 at (l=781.0, t=648.0, r=1022.0, b=693.0)px
+Text = '[演示订单 · 未支付]'
+Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+Has 7 siblings
+
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists(SemanticsNodeInteraction.kt:125)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists$default(SemanticsNodeInteraction.kt:124)
+at com.silkreverie.app.CoreFlowInstrumentedTest.registerLoginAddToCartAndSubmitOrder(CoreFlowInstrumentedTest.kt:39)
+
+INSTRUMENTATION_STATUS: test=registerLoginAddToCartAndSubmitOrder
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 20.186
+There was 1 failure:
+1) registerLoginAddToCartAndSubmitOrder(com.silkreverie.app.CoreFlowInstrumentedTest)
+java.lang.AssertionError: Failed: assertExists.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + EditableText contains '演示订单 · 未支付' (ignoreCase: false))
+Nodes found:
+1) Node #469 at (l=781.0, t=300.0, r=1022.0, b=345.0)px
+Text = '[演示订单 · 未支付]'
+Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+Has 7 siblings
+2) Node #477 at (l=781.0, t=648.0, r=1022.0, b=693.0)px
+Text = '[演示订单 · 未支付]'
+Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+Has 7 siblings
+
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists(SemanticsNodeInteraction.kt:125)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists$default(SemanticsNodeInteraction.kt:124)
+at com.silkreverie.app.CoreFlowInstrumentedTest.registerLoginAddToCartAndSubmitOrder(CoreFlowInstrumentedTest.kt:39)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1
+

@@ -1,0 +1,19 @@
+// Local-only init script: redirect Robolectric's user.home (download lock + Maven cache)
+// and the JVM temp directory into the workspace, and use a pre-downloaded SDK jar
+// offline, because the real user profile is read-only inside the sandbox.
+import org.gradle.api.tasks.testing.Test
+
+gradle.projectsLoaded {
+    rootProject.allprojects {
+        tasks.withType(Test).configureEach {
+            def ws = gradle.gradleUserHomeDir.parentFile
+            def home = new File(ws, '.userhome')
+            def tmp = new File(ws, '.tmpdir')
+            tmp.mkdirs()
+            systemProperty 'user.home', home.absolutePath
+            systemProperty 'java.io.tmpdir', tmp.absolutePath
+            systemProperty 'robolectric.offline', 'true'
+            systemProperty 'robolectric.dependency.dir', new File(ws, '.robolectric-deps').absolutePath
+        }
+    }
+}

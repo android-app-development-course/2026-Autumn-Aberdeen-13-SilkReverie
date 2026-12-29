@@ -1,0 +1,94 @@
+{
+  "platform": "BrowserStack App Automate",
+  "framework": "Espresso",
+  "date_local": "2026-12-19",
+  "app": {
+    "version_name": "1.0.1",
+    "version_code": 11,
+    "package": "com.silkreverie.app",
+    "apk_sha256": "159c3b691be94a6305b43823e46f0846a1c86816999a9d0bb0fb04d3b7cb58b7"
+  },
+  "test": {
+    "package": "com.silkreverie.app.test",
+    "class": "com.silkreverie.app.CoreFlowInstrumentedTest",
+    "method": "registerLoginAddToCartAndSubmitOrder",
+    "runner": "androidx.test.runner.AndroidJUnitRunner",
+    "apk_sha256": "aa4d2c4b23d6c56f203221966d2cf7fcfc0c548426996b83ac36827ac48c0f7a"
+  },
+  "final_passing_build": {
+    "build_id": "997149ade3e91b65af675c7fbe8c5e6bf4f2ab0a",
+    "status": "passed",
+    "start_time_utc": "2026-12-19 11:13:03 UTC",
+    "duration_seconds": 77,
+    "devices": [
+      {
+        "device": "Google Pixel 6",
+        "os": "android",
+        "os_version": "12.0",
+        "status": "passed",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "instrumentation_time_seconds": 3.488,
+        "session_id": "51b80f3c857d49decce2b33d4373ae0d150e9751"
+      },
+      {
+        "device": "OnePlus 11R",
+        "os": "android",
+        "os_version": "13.0",
+        "status": "passed",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "instrumentation_time_seconds": 3.183,
+        "session_id": "d7165a717297906853976a261ad43a95703a408e"
+      }
+    ]
+  },
+  "samsung_s21_retry_build": {
+    "build_id": "b322cc0908c25ce1861ff576afd67ac713462edd",
+    "status": "failed",
+    "start_time_utc": "2026-12-19 11:16:50 UTC",
+    "devices": [
+      {
+        "device": "Samsung Galaxy S21",
+        "os": "android",
+        "os_version": "11.0",
+        "status": "failed",
+        "tests": 1,
+        "passed": 0,
+        "failed": 1,
+        "instrumentation_time_seconds": 2.154,
+        "failure": "Same assertion as Build 1: Compose node with text '商品' not found after login (CoreFlowInstrumentedTest.kt:52); failure reproduced; no crash/ANR; no code fix applied."
+      }
+    ]
+  },
+  "initial_build": {
+    "build_id": "be012eb7e3441596ed0ce4c146cd33a60f0e5120",
+    "status": "failed",
+    "start_time_utc": "2026-12-19 11:10:13 UTC",
+    "duration_seconds": 78,
+    "devices": [
+      {
+        "device": "Google Pixel 6",
+        "os": "android",
+        "os_version": "12.0",
+        "status": "passed",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "session_id": "a11d58ceb7b8dfa44adbf52b7a3a8661945b8678"
+      },
+      {
+        "device": "Samsung Galaxy S21",
+        "os": "android",
+        "os_version": "11.0",
+        "status": "failed",
+        "tests": 1,
+        "passed": 0,
+        "failed": 1,
+        "failure": "After login, test could not find Compose node with text '商品' (CoreFlowInstrumentedTest.kt:52); no crash/ANR in instrumentation log; cause not determined; no code fix applied."
+      }
+    ]
+  }
+}

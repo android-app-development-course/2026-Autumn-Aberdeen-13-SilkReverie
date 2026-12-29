@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.silkreverie.app.CoreFlowInstrumentedTest" tests="1" failures="0" errors="0" skipped="0" time="27.998" timestamp="2026-12-18T17:28:38" hostname="localhost">
+  <properties>
+    <property name="device" value="SilkReverie_API36(AVD) - 16" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="registerLoginAddToCartAndSubmitOrder" classname="com.silkreverie.app.CoreFlowInstrumentedTest" time="25.618" />
+</testsuite>

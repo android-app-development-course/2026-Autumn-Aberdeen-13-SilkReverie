@@ -1,0 +1,21 @@
+﻿采集时间（Asia/Shanghai）: 2026-12-19 01:28
+AVD 名称: SilkReverie_API36（从 C:\Android\Sdk\system-images\android-36\default\x86_64 新建的 Pixel 6 配置，x86_64，2 核，2048MB RAM，1080x2400 / 420dpi）
+说明: 本机 Android Emulator（Android 16 / API 36），不是第三方真机云平台
+
+ro.product.manufacturer=unknown
+ro.product.model=Android SDK built for x86_64
+ro.product.device=emu64x
+ro.build.version.release=16
+ro.build.version.sdk=36
+ro.build.version.incremental=13818094
+ro.build.fingerprint=Android/sdk_phone64_x86_64/emu64x:16/BE2A.250530.026.D1/13818094:userdebug/test-keys
+ro.build.version.security_patch=2025-07-05
+ro.debuggable=1
+ro.boot.qemu=1
+ro.kernel.qemu=1
+ro.hardware.egl=emulation
+
+adb wm size: Physical size: 1080x2400
+adb wm density: Physical density: 420
+adb devices -l: List of devices attached
+emulator-5554          device product:sdk_phone64_x86_64 model:Android_SDK_built_for_x86_64 device:emu64x transport_id:1

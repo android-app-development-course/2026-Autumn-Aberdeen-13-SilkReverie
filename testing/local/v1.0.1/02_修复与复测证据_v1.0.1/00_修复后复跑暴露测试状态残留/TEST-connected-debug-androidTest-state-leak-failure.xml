@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.silkreverie.app.CoreFlowInstrumentedTest" tests="1" failures="1" errors="0" skipped="0" time="21.777" timestamp="2026-12-18T17:25:55" hostname="localhost">
+  <properties>
+    <property name="device" value="SilkReverie_API36(AVD) - 16" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="registerLoginAddToCartAndSubmitOrder" classname="com.silkreverie.app.CoreFlowInstrumentedTest" time="20.191">
+    <failure>java.lang.AssertionError: Failed: assertExists.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + EditableText contains '演示订单 · 未支付' (ignoreCase: false))
+Nodes found:
+1) Node #469 at (l=781.0, t=300.0, r=1022.0, b=345.0)px
+Text = '[演示订单 · 未支付]'
+Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+Has 7 siblings
+2) Node #477 at (l=781.0, t=648.0, r=1022.0, b=693.0)px
+Text = '[演示订单 · 未支付]'
+Actions = [SetTextSubstitution, ShowTextSubstitution, ClearTextSubstitution, GetTextLayoutResult]
+Has 7 siblings
+
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists(SemanticsNodeInteraction.kt:125)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists$default(SemanticsNodeInteraction.kt:124)
+at com.silkreverie.app.CoreFlowInstrumentedTest.registerLoginAddToCartAndSubmitOrder(CoreFlowInstrumentedTest.kt:39)
+</failure>
+  </testcase>
+</testsuite>

@@ -1,0 +1,28 @@
+{
+  "automation_session": {
+    "name": "Google Pixel 6",
+    "duration": 63,
+    "os": "android",
+    "os_version": "12.0",
+    "browser_version": "app",
+    "browser": null,
+    "device": "Google Pixel 6",
+    "status": "passed",
+    "hashed_id": "51b80f3c857d49decce2b33d4373ae0d150e9751",
+    "reason": "",
+    "build_name": "Build #2: silkreverie-v1.0.1-debug.apk v1.0.1",
+    "project_name": "SilkReverie Phase 3",
+    "build_hashed_id": "997149ade3e91b65af675c7fbe8c5e6bf4f2ab0a",
+    "framework": "espresso",
+    "browserstack_status": "passed",
+    "created_at": "2026-12-19T11:13:03.000Z",
+    "app_details": {
+      "app_url": "bs://d626bdab09e5aa3bfbd82fc8e1ce06b4bb850f22",
+      "app_name": "com.silkreverie.app",
+      "app_version": "1.0.1",
+      "app_custom_id": null,
+      "uploaded_at": "2026-12-19T11:09:54.000Z",
+      "app_filename": "silkreverie-v1.0.1-debug.apk"
+    }
+  }
+}

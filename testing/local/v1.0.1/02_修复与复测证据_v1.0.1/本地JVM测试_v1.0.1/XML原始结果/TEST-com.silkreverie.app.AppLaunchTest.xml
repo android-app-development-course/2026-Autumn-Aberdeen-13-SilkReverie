@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.silkreverie.app.AppLaunchTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-18T17:22:53.091Z" hostname="LAPTOP-H0GQMFHD" time="18.435">
+  <properties/>
+  <testcase name="mainActivityLaunchesWithDefaultViewModelFactory" classname="com.silkreverie.app.AppLaunchTest" time="18.435"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

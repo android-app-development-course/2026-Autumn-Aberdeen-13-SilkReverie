@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.silkreverie.app.CoreFlowInstrumentedTest" tests="1" failures="1" errors="0" skipped="0" time="11.755" timestamp="2026-12-18T17:09:54" hostname="localhost">
+  <properties>
+    <property name="device" value="SilkReverie_API36(AVD) - 16" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="registerLoginAddToCartAndSubmitOrder" classname="com.silkreverie.app.CoreFlowInstrumentedTest" time="10.374">
+    <failure>java.lang.AssertionError: Failed to inject touch input.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (Text + EditableText contains '结算（1）' (ignoreCase: false))
+
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+at androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:394)
+at androidx.compose.ui.test.Actions_androidKt.performClickImpl(Actions.android.kt:20)
+at androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:54)
+at com.silkreverie.app.CoreFlowInstrumentedTest.registerLoginAddToCartAndSubmitOrder(CoreFlowInstrumentedTest.kt:36)
+</failure>
+  </testcase>
+</testsuite>

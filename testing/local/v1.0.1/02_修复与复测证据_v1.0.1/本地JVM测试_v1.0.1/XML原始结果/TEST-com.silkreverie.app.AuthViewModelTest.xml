@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.silkreverie.app.AuthViewModelTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-18T17:23:11.552Z" hostname="LAPTOP-H0GQMFHD" time="0.999">
+  <properties/>
+  <testcase name="unregisteredLoginShowsGuidanceWithoutConsumingAttempt" classname="com.silkreverie.app.AuthViewModelTest" time="0.159"/>
+  <testcase name="successfulLoginEntersHomeAndLogoutReturnsToLogin" classname="com.silkreverie.app.AuthViewModelTest" time="0.177"/>
+  <testcase name="threeFailuresLockLoginAndNewRegistrationResetsCounter" classname="com.silkreverie.app.AuthViewModelTest" time="0.195"/>
+  <testcase name="passwordIsStoredAsSaltedDigestRatherThanPlaintext" classname="com.silkreverie.app.AuthViewModelTest" time="0.176"/>
+  <testcase name="registrationReturnsToLoginAndPrefillsOnlyUsername" classname="com.silkreverie.app.AuthViewModelTest" time="0.158"/>
+  <testcase name="emptyCredentialsAndWrongPasswordHaveDifferentEffects" classname="com.silkreverie.app.AuthViewModelTest" time="0.133"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

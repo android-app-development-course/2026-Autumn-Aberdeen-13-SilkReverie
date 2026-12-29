@@ -1,0 +1,362 @@
+[
+  {
+    "os": "android",
+    "os_version": "13.0",
+    "device": "Samsung Galaxy S23 Ultra",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "13.0",
+    "device": "Samsung Galaxy S23",
+    "realMobile": true,
+    "device_tier": "Tier 2",
+    "device_limit": 40
+  },
+  {
+    "os": "android",
+    "os_version": "12.0",
+    "device": "Samsung Galaxy S22 Ultra",
+    "realMobile": true,
+    "device_tier": "Tier 3",
+    "device_limit": 16
+  },
+  {
+    "os": "android",
+    "os_version": "12.0",
+    "device": "Samsung Galaxy S22 Plus",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "12.0",
+    "device": "Samsung Galaxy S22",
+    "realMobile": true,
+    "device_tier": "Tier 3",
+    "device_limit": 16
+  },
+  {
+    "os": "android",
+    "os_version": "12.0",
+    "device": "Samsung Galaxy S21",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "11.0",
+    "device": "Samsung Galaxy S21",
+    "realMobile": true,
+    "device_tier": "Tier 2",
+    "device_limit": 40
+  },
+  {
+    "os": "android",
+    "os_version": "10.0",
+    "device": "Samsung Galaxy S20",
+    "realMobile": true,
+    "device_tier": "Tier 3",
+    "device_limit": 16
+  },
+  {
+    "os": "android",
+    "os_version": "17.0",
+    "device": "Samsung Galaxy S25",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "16.0",
+    "device": "Samsung Galaxy S26 Ultra",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "16.0",
+    "device": "Samsung Galaxy S26",
+    "realMobile": true,
+    "device_tier": "Tier 1",
+    "device_limit": 80
+  },
+  {
+    "os": "android",
+    "os_version": "16.0",
+    "device": "Samsung Galaxy S24",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "15.0",
+    "device": "Samsung Galaxy S25 Ultra",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "15.0",
+    "device": "Samsung Galaxy S25",
+    "realMobile": true,
+    "device_tier": "Tier 1",
+    "device_limit": 80
+  },
+  {
+    "os": "android",
+    "os_version": "14.0",
+    "device": "Samsung Galaxy S24 Ultra",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "14.0",
+    "device": "Samsung Galaxy S24",
+    "realMobile": true,
+    "device_tier": "Tier 2",
+    "device_limit": 40
+  },
+  {
+    "os": "android",
+    "os_version": "11.0",
+    "device": "Samsung Galaxy M32",
+    "realMobile": true,
+    "device_tier": "Tier 3",
+    "device_limit": 16
+  },
+  {
+    "os": "android",
+    "os_version": "18 Beta",
+    "device": "Google Pixel 9",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "17.0",
+    "device": "Google Pixel 9",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "17.0",
+    "device": "Google Pixel 11 Pro XL",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "17.0",
+    "device": "Google Pixel 11 Pro",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "17.0",
+    "device": "Google Pixel 11",
+    "realMobile": true,
+    "device_tier": "Tier 3",
+    "device_limit": 16
+  },
+  {
+    "os": "android",
+    "os_version": "16.0",
+    "device": "Google Pixel 9",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "16.0",
+    "device": "Google Pixel 10 Pro XL",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "16.0",
+    "device": "Google Pixel 10 Pro",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "16.0",
+    "device": "Google Pixel 10",
+    "realMobile": true,
+    "device_tier": "Tier 3",
+    "device_limit": 16
+  },
+  {
+    "os": "android",
+    "os_version": "15.0",
+    "device": "Google Pixel 9 Pro XL",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "15.0",
+    "device": "Google Pixel 9 Pro",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "15.0",
+    "device": "Google Pixel 9",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "14.0",
+    "device": "Google Pixel 8 Pro",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "14.0",
+    "device": "Google Pixel 8",
+    "realMobile": true,
+    "device_tier": "Tier 3",
+    "device_limit": 16
+  },
+  {
+    "os": "android",
+    "os_version": "13.0",
+    "device": "Google Pixel 7 Pro",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "13.0",
+    "device": "Google Pixel 7",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "12.0",
+    "device": "Google Pixel 6",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "15.0",
+    "device": "OnePlus 13R",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "14.0",
+    "device": "OnePlus 12R",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "13.0",
+    "device": "OnePlus 11R",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "11.0",
+    "device": "Motorola Moto G71 5G",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "12.0",
+    "device": "Huawei Nova 11 SE",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 0
+  },
+  {
+    "os": "android",
+    "os_version": "17.0",
+    "device": "Samsung Galaxy Tab S12 Plus",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "16.0",
+    "device": "Samsung Galaxy Tab S11",
+    "realMobile": true,
+    "device_tier": "Tier 2",
+    "device_limit": 40
+  },
+  {
+    "os": "android",
+    "os_version": "15.0",
+    "device": "Samsung Galaxy Tab S10 Plus",
+    "realMobile": true,
+    "device_tier": "Tier 3",
+    "device_limit": 16
+  },
+  {
+    "os": "android",
+    "os_version": "14.0",
+    "device": "Samsung Galaxy Tab A9 Plus",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "13.0",
+    "device": "Samsung Galaxy Tab S9",
+    "realMobile": true,
+    "device_tier": "Tier 4",
+    "device_limit": 5
+  },
+  {
+    "os": "android",
+    "os_version": "12.0",
+    "device": "Samsung Galaxy Tab S8",
+    "realMobile": true,
+    "device_tier": "Tier 3",
+    "device_limit": 16
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "automation_session": {
+    "name": "Samsung Galaxy S21",
+    "duration": 66,
+    "os": "android",
+    "os_version": "11.0",
+    "browser_version": "app",
+    "browser": null,
+    "device": "Samsung Galaxy S21",
+    "status": "failed",
+    "hashed_id": "6f6e3d3777575d854924698edc4f87120b3ea7df",
+    "reason": "",
+    "build_name": "Build #3: silkreverie-v1.0.1-debug.apk v1.0.1",
+    "project_name": "SilkReverie Phase 3",
+    "build_hashed_id": "b322cc0908c25ce1861ff576afd67ac713462edd",
+    "framework": "espresso",
+    "browserstack_status": "failed",
+    "created_at": "2026-12-19T11:16:50.000Z",
+    "app_details": {
+      "app_url": "bs://d626bdab09e5aa3bfbd82fc8e1ce06b4bb850f22",
+      "app_name": "com.silkreverie.app",
+      "app_version": "1.0.1",
+      "app_custom_id": null,
+      "uploaded_at": "2026-12-19T11:09:54.000Z",
+      "app_filename": "silkreverie-v1.0.1-debug.apk"
+    }
+  }
+}

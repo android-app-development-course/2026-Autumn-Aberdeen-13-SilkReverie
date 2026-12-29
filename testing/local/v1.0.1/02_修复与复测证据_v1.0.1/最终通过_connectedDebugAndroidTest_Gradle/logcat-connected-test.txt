@@ -1,0 +1,422 @@
+12-18 17:28:09.481  5083  5102 I TestRunner: started: registerLoginAddToCartAndSubmitOrder(com.silkreverie.app.CoreFlowInstrumentedTest)
+12-18 17:28:09.836  5083  5102 W FileTestStorage: Output properties is not supported.
+12-18 17:28:09.838  5083  5102 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+12-18 17:28:09.858  5083  5083 D EventInjectionStrategy: Creating injection strategy with input manager.
+12-18 17:28:09.859  5083  5083 I silkreverie.app: hiddenapi: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/InputManagerEventInjectionStrategy; (domain=app) using reflection: allowed
+12-18 17:28:09.860  5083  5083 I silkreverie.app: hiddenapi: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/InputManagerEventInjectionStrategy; (domain=app) using reflection: allowed
+12-18 17:28:09.861  5083  5083 I silkreverie.app: hiddenapi: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/InputManagerEventInjectionStrategy; (domain=app) using reflection: allowed
+12-18 17:28:09.871  5083  5083 I silkreverie.app: hiddenapi: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/Interrogator; (domain=app) using reflection: allowed
+12-18 17:28:09.872  5083  5083 I silkreverie.app: hiddenapi: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/Interrogator; (domain=app) using reflection: allowed
+12-18 17:28:09.872  5083  5083 I silkreverie.app: hiddenapi: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/Interrogator; (domain=app) using reflection: allowed
+12-18 17:28:09.875  5083  5102 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@5c47129]
+12-18 17:28:09.963  5083  5102 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-18 17:28:09.996  5083  5102 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-18 17:28:10.021   659  1267 I system_server: AssetManager2(0x76ea2c1a3f58) locale list changing from [] to [en-US]
+12-18 17:28:10.027   659  1267 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10150, packageName = null, attributionTag = null, token = android.os.Binder@46b128c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-18 17:28:10.073   990  1131 I ndroid.systemui: AssetManager2(0x76ea2c154138) locale list changing from [] to [en-US]
+12-18 17:28:10.137   990  1140 D SplashScreenView: Build android.window.SplashScreenView{374d97f V.E...... ......ID 0,0-0,0}
+12-18 17:28:10.137   990  1140 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-18 17:28:10.137   990  1140 D SplashScreenView: Branding: view: android.view.View{a3f7d4c G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-18 17:28:10.164  1297  1297 W SplitSelectStateCtor: Missing session instanceIds
+12-18 17:28:10.164  1297  1297 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-18 17:28:10.246   517  1271 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-18 17:28:10.257   659   901 D WifiClientModeImpl[72127:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-18 17:28:10.258   659   901 D WifiDataStall: tx tput in kbps: 11000
+12-18 17:28:10.258   659   901 D WifiDataStall: rx tput in kbps: 11000
+12-18 17:28:10.258   659   901 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-18 17:28:10.258   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:10.258   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:10.258   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:10.258   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:10.311   442   470 I netd    : tetherGetStats() -> {[]} <0.84ms>
+12-18 17:28:10.324   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:10.324   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:10.324   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:10.324   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:10.324   659   901 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 2111647328 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-18 17:28:10.324   659   901 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-18 17:28:10.324   659   901 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1205184476 RSSI -50 txSpeed -1
+12-18 17:28:10.324   659   901 D WifiClientModeImpl[72127:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3194] from screen [on:0 period:-1976406700] score=60
+12-18 17:28:10.397   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.401   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.443   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.466   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.467   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.467   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.467   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:10.561  5083  5083 I silkreverie.app: AssetManager2(0x76ea2c131e58) locale list changing from [] to [en-US]
+12-18 17:28:10.775  5083  5083 D LifecycleMonitor: Lifecycle status change: com.silkreverie.app.MainActivity@599453f in: PRE_ON_CREATE
+12-18 17:28:10.790  5083  5083 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-18 17:28:10.854  1297  1297 D VRI[QuickstepLauncher]: visibilityChanged oldVisibility=true newVisibility=false
+12-18 17:28:10.861   659  1079 W HWUI    : Image decoding logging dropped!
+12-18 17:28:10.888  5083  5083 D CompatChangeReporter: Compat change id reported: 309578419; UID 10150; state: ENABLED
+12-18 17:28:10.925  5083  5083 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-18 17:28:11.040   659  4299 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-18 17:28:11.260  5083  5083 D LifecycleMonitor: Lifecycle status change: com.silkreverie.app.MainActivity@599453f in: CREATED
+12-18 17:28:11.262  5083  5083 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.silkreverie.app.MainActivity@599453f
+12-18 17:28:11.266  5083  5083 D LifecycleMonitor: Lifecycle status change: com.silkreverie.app.MainActivity@599453f in: STARTED
+12-18 17:28:11.266  5083  5083 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.silkreverie.app.MainActivity@599453f
+12-18 17:28:11.295  5083  5083 D LifecycleMonitor: Lifecycle status change: com.silkreverie.app.MainActivity@599453f in: RESUMED
+12-18 17:28:11.298  5083  5083 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.silkreverie.app.MainActivity@599453f
+12-18 17:28:11.300  5083  5083 D CompatChangeReporter: Compat change id reported: 352594277; UID 10150; state: ENABLED
+12-18 17:28:11.312  5083  5083 D CompatChangeReporter: Compat change id reported: 349153669; UID 10150; state: ENABLED
+12-18 17:28:11.398  5083  5083 W HWUI    : Unknown dataspace 0
+12-18 17:28:11.528  5083  5105 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-18 17:28:11.533  5083  5105 I EGL_emulation: Opening libGLESv2_emulation.so
+12-18 17:28:11.563  5083  5105 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-18 17:28:12.126  5083  5083 W silkreverie.app: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-18 17:28:12.126  5083  5083 W silkreverie.app: Common causes for lock verification issues are non-optimized dex code
+12-18 17:28:12.126  5083  5083 W silkreverie.app: and incorrect proguard optimizations.
+12-18 17:28:12.130  5083  5083 W silkreverie.app: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-18 17:28:12.130  5083  5083 W silkreverie.app: Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-18 17:28:12.131  5083  5083 W silkreverie.app: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-18 17:28:12.131  5083  5083 W silkreverie.app: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-18 17:28:13.327   659   901 D WifiClientModeImpl[72127:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-18 17:28:13.327   659   901 D WifiDataStall: tx tput in kbps: 11000
+12-18 17:28:13.327   659   901 D WifiDataStall: rx tput in kbps: 11000
+12-18 17:28:13.327   659   901 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-18 17:28:13.327   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:13.327   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:13.327   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:13.327   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:13.328   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:13.328   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:13.328   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:13.328   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:13.339   659   901 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 2111647328 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-18 17:28:13.340   659   901 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-18 17:28:13.340   659   901 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1205184476 RSSI -50 txSpeed -1
+12-18 17:28:13.340   659   901 D WifiClientModeImpl[72127:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3015] from screen [on:0 period:-1976403684] score=60
+12-18 17:28:13.749  1150  1362 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-18 17:28:14.703  5083  5113 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[MainActivity]#0) as ready
+12-18 17:28:14.716  5083  5113 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[MainActivity]#1) as ready
+12-18 17:28:14.734   659   686 I ActivityTaskManager: Displayed com.silkreverie.app/.MainActivity for user 0: +4s715ms
+12-18 17:28:15.007   990  1131 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@ec4cf76
+12-18 17:28:15.083   442   470 I netd    : tetherGetStats() -> {[]} <3.52ms>
+12-18 17:28:15.092  5083  5093 I HWUI    : Davey! duration=3386ms; Flags=1, FrameTimelineVsyncId=21592, IntendedVsync=2070072161801, Vsync=2070072161801, InputEventId=0, HandleInputStart=2070086263360, AnimationStart=2070086264353, PerformTraversalsStart=2070086265045, DrawStart=2072093086135, FrameDeadline=2070088828467, FrameStartTime=2070086259357, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2072199834619, SyncStart=2072200219665, IssueDrawCommandsStart=2072201443320, SwapBuffers=2073281615127, FrameCompleted=2073458805514, DequeueBufferDuration=5261, QueueBufferDuration=6836524, GpuCompleted=2073458553613, SwapBuffersCompleted=2073458805514, DisplayPresentTime=0, CommandSubmissionCompleted=2073281615127,
+12-18 17:28:15.115  5083  5083 I Choreographer: Skipped 203 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:15.135  1297  1297 D BaseDepthController: setSurface:
+12-18 17:28:15.135  1297  1297 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-18 17:28:15.135  1297  1297 D BaseDepthController: 	mBaseSurface: null
+12-18 17:28:15.135  1297  1297 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-18 17:28:15.162  1297  1297 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-18 17:28:15.162  1297  1297 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(StateManager.java:463)
+12-18 17:28:15.162  1297  1297 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(StateManager.java:454)
+12-18 17:28:15.162  1297  1297 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(StatefulActivity.java:120)
+12-18 17:28:15.163  1297  1297 D StatsLog: LAUNCHER_ONSTOP
+12-18 17:28:15.284   659   776 I ImeTracker: com.silkreverie.app:6b6e8fa2: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-18 17:28:15.315   659  2932 W system_server: Long monitor contention with owner android.anim (690) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:118) waiters=0 in void com.android.server.wm.Session.setWallpaperZoomOut(android.os.IBinder, float) for 180ms
+12-18 17:28:15.451  5083  5083 D InsetsController: hide(ime(), fromIme=false)
+12-18 17:28:15.454  5083  5083 I ImeTracker: com.silkreverie.app:6b6e8fa2: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-18 17:28:15.510   659  2932 I ImeTracker: system_server:8fc2b2bb: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-18 17:28:15.516   659   689 I ImeTracker: system_server:8fc2b2bb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-18 17:28:15.607  5083  5115 D ProfileInstaller: Installing profile for com.silkreverie.app
+12-18 17:28:15.757  5083  5088 I silkreverie.app: Background concurrent mark compact GC freed 5153KB AllocSpace bytes, 8(288KB) LOS objects, 49% free, 4456KB/8912KB, paused 4.537ms,3.579ms total 565.997ms
+12-18 17:28:16.351   659   901 D WifiClientModeImpl[72127:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-18 17:28:16.351   659   901 D WifiDataStall: tx tput in kbps: 11000
+12-18 17:28:16.351   659   901 D WifiDataStall: rx tput in kbps: 11000
+12-18 17:28:16.351   659   901 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-18 17:28:16.351   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:16.351   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:16.351   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:16.351   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:16.351   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:16.351   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:16.351   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:16.351   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:16.352   659   901 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 2111647328 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-18 17:28:16.352   659   901 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-18 17:28:16.352   659   901 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1205184476 RSSI -50 txSpeed -1
+12-18 17:28:16.352   659   901 D WifiClientModeImpl[72127:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3012] from screen [on:0 period:-1976400672] score=60
+12-18 17:28:16.626  5083  5083 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-18 17:28:16.626  5083  5083 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-18 17:28:17.400  5083  5083 I Choreographer: Skipped 59 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:17.776  5083  5093 I HWUI    : Davey! duration=1337ms; Flags=0, FrameTimelineVsyncId=21829, IntendedVsync=2074805494945, Vsync=2075788828239, InputEventId=0, HandleInputStart=2075795457315, AnimationStart=2075795458555, PerformTraversalsStart=2075795659747, DrawStart=2075798346500, FrameDeadline=2074822161611, FrameStartTime=2075791936129, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2075864729460, SyncStart=2075864981862, IssueDrawCommandsStart=2075865184531, SwapBuffers=2076024420275, FrameCompleted=2076142924274, DequeueBufferDuration=5054, QueueBufferDuration=40408272, GpuCompleted=2076142815239, SwapBuffersCompleted=2076142924274, DisplayPresentTime=0, CommandSubmissionCompleted=2076024420275,
+12-18 17:28:17.864  5083  5087 I silkreverie.app: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-18 17:28:17.914  5083  5083 D InsetsController: show(ime(), fromIme=false)
+12-18 17:28:17.925  5083  5083 I ImeTracker: com.silkreverie.app:1c11571f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-18 17:28:17.987   442   470 I netd    : tetherGetStats() -> {[]} <0.46ms>
+12-18 17:28:18.027  1568  1568 I LatinIME: Starting input. Cursor position = 0,0
+12-18 17:28:19.063  5083  5083 I ImeTracker: com.silkreverie.app:5d557dbc: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-18 17:28:19.070  5083  5083 D InsetsController: show(ime(), fromIme=false)
+12-18 17:28:19.070  5083  5083 I ImeTracker: com.silkreverie.app:5d557dbc: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-18 17:28:19.093  5083  5083 I Choreographer: Skipped 51 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:19.214  5083  5083 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.silkreverie.app
+12-18 17:28:19.226  5083  5093 I HWUI    : Davey! duration=964ms; Flags=0, FrameTimelineVsyncId=21909, IntendedVsync=2076622161539, Vsync=2077472161505, InputEventId=0, HandleInputStart=2077489117995, AnimationStart=2077489119376, PerformTraversalsStart=2077489359620, DrawStart=2077489500464, FrameDeadline=2076638828205, FrameStartTime=2077484741248, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2077515704035, SyncStart=2077526870688, IssueDrawCommandsStart=2077527382363, SwapBuffers=2077530483605, FrameCompleted=2077598117541, DequeueBufferDuration=5690, QueueBufferDuration=9314120, GpuCompleted=2077564302537, SwapBuffersCompleted=2077598117541, DisplayPresentTime=0, CommandSubmissionCompleted=2077530483605,
+12-18 17:28:19.288  5083  5083 I ImeTracker: com.silkreverie.app:1c11571f: onShown
+12-18 17:28:19.368   659   901 D WifiClientModeImpl[72127:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-18 17:28:19.368   659   901 D WifiDataStall: tx tput in kbps: 11000
+12-18 17:28:19.368   659   901 D WifiDataStall: rx tput in kbps: 11000
+12-18 17:28:19.368   659   901 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-18 17:28:19.369   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:19.370   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:19.370   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:19.370   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:19.370   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:19.370   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:19.370   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:19.370   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:19.492   659   901 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 2111647328 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-18 17:28:19.494   659   901 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-18 17:28:19.494   659   901 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1205184476 RSSI -50 txSpeed -1
+12-18 17:28:19.529   659   901 D WifiClientModeImpl[72127:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3177] from screen [on:0 period:-1976397495] score=60
+12-18 17:28:19.739  5083  5083 W FrameTracker: Missed SF frame:JANK_COMPOSER, 21975, 292186443, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.silkreverie.app>
+12-18 17:28:19.971  5083  5083 D InsetsController: show(ime(), fromIme=false)
+12-18 17:28:19.975   659   776 I ImeTracker: com.silkreverie.app:9804e787: onRequestShow at ORIGIN_SERVER reason ATTACH_NEW_INPUT fromUser false
+12-18 17:28:19.978  5083  5083 I ImeTracker: com.silkreverie.app:cd9ee1bf: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-18 17:28:19.979  5083  5083 I ImeTracker: com.silkreverie.app:cd9ee1bf: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-18 17:28:20.000  1568  1568 I LatinIME: Starting input. Cursor position = 0,0
+12-18 17:28:20.902  5083  5083 I ImeTracker: com.silkreverie.app:e9c0bb8f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-18 17:28:20.906  5083  5083 D InsetsController: show(ime(), fromIme=false)
+12-18 17:28:20.908  5083  5083 I ImeTracker: com.silkreverie.app:e9c0bb8f: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-18 17:28:20.910  5083  5083 I Choreographer: Skipped 45 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:20.963  5083  5111 I HWUI    : Davey! duration=799ms; Flags=0, FrameTimelineVsyncId=22070, IntendedVsync=2078538828129, Vsync=2079288828099, InputEventId=0, HandleInputStart=2079307027476, AnimationStart=2079307028743, PerformTraversalsStart=2079307029533, DrawStart=2079307267986, FrameDeadline=2078555494795, FrameStartTime=2079301306984, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2079322615908, SyncStart=2079323712180, IssueDrawCommandsStart=2079323760484, SwapBuffers=2079329793991, FrameCompleted=2079339799772, DequeueBufferDuration=3486, QueueBufferDuration=788364, GpuCompleted=2079339799772, SwapBuffersCompleted=2079339598188, DisplayPresentTime=0, CommandSubmissionCompleted=2079329793991,
+12-18 17:28:21.236   659   907 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-18 17:28:21.236   659   907 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-18 17:28:21.236   659   907 D InetDiagMessage: Destroyed live tcp sockets for uids={10134} in 1ms
+12-18 17:28:22.533   659   901 D WifiClientModeImpl[72127:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-18 17:28:22.534   659   901 D WifiDataStall: tx tput in kbps: 11000
+12-18 17:28:22.534   659   901 D WifiDataStall: rx tput in kbps: 11000
+12-18 17:28:22.534   659   901 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-18 17:28:22.534   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:22.534   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:22.534   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:22.534   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:22.534   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:22.534   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:22.534   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:22.534   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:22.534   659   901 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 2111647328 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-18 17:28:22.534   659   901 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-18 17:28:22.535   659   901 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1205184476 RSSI -50 txSpeed -1
+12-18 17:28:22.535   659   901 D WifiClientModeImpl[72127:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:2972] from screen [on:0 period:-1976394489] score=60
+12-18 17:28:22.834  5083  5083 I Choreographer: Skipped 72 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:22.840  5083  5083 D InsetsController: hide(ime(), fromIme=false)
+12-18 17:28:22.846  5083  5083 I ImeTracker: com.silkreverie.app:2cee17c6: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-18 17:28:22.847  5083  5083 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=ImeCallback=ImeOnBackInvokedCallback@154731287 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@5b56e25
+12-18 17:28:22.877  1568  1568 I LatinIME: Starting input. Cursor position = -1,-1
+12-18 17:28:22.980   659  1267 I ImeTracker: system_server:26ab0174: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-18 17:28:23.046   659   738 I ImeTracker: com.silkreverie.app:9804e787: onFailed at PHASE_WM_ABORT_SHOW_IME_POST_LAYOUT
+12-18 17:28:23.052  1568  1568 I ImeTracker: system_server:26ab0174: onHidden
+12-18 17:28:23.146   442   470 I netd    : tetherGetStats() -> {[]} <0.40ms>
+12-18 17:28:23.185  5083  5111 I HWUI    : Davey! duration=1443ms; Flags=0, FrameTimelineVsyncId=22115, IntendedVsync=2080022161403, Vsync=2081222161355, InputEventId=0, HandleInputStart=2081227724369, AnimationStart=2081227725928, PerformTraversalsStart=2081250864348, DrawStart=2081259438673, FrameDeadline=2080038828069, FrameStartTime=2081225457576, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2081327930437, SyncStart=2081353892078, IssueDrawCommandsStart=2081354674552, SwapBuffers=2081398884705, FrameCompleted=2081491805130, DequeueBufferDuration=6054, QueueBufferDuration=24843980, GpuCompleted=2081491409156, SwapBuffersCompleted=2081491805130, DisplayPresentTime=0, CommandSubmissionCompleted=2081398884705,
+12-18 17:28:23.315   659   690 I ImeTracker: system_server:4f969442: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-18 17:28:23.387  5083  5083 I ImeTracker: system_server:4f969442: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-18 17:28:23.388  5083  5083 W FrameTracker: Missed SF frame:JANK_COMPOSER, 22129, 286749688, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.silkreverie.app>
+12-18 17:28:23.547  5083  5083 D InsetsController: show(ime(), fromIme=false)
+12-18 17:28:23.553  5083  5083 I ImeTracker: com.silkreverie.app:73627db8: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-18 17:28:23.662   659   738 I ImeTracker: system_server:a3b93da4: onRequestShow at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-18 17:28:23.888  1150  1362 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-18 17:28:24.009  1568  1568 I LatinIME: Starting input. Cursor position = 0,0
+12-18 17:28:24.267   659  2932 I ImeTracker: com.silkreverie.app:73627db8: onCancelled at PHASE_WM_ABORT_SHOW_IME_POST_LAYOUT
+12-18 17:28:24.652  5083  5083 I ImeTracker: com.silkreverie.app:7872d711: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-18 17:28:24.683  5083  5083 D InsetsController: show(ime(), fromIme=false)
+12-18 17:28:24.683  5083  5083 I ImeTracker: com.silkreverie.app:7872d711: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-18 17:28:24.683  5083  5083 I Choreographer: Skipped 67 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:24.737  5083  5083 I ImeTracker: com.silkreverie.app:73627db8: onShown
+12-18 17:28:24.761   659   735 I ImeTracker: com.silkreverie.app:73627db8: setFinished on previously finished token at PHASE_NOT_SET with STATUS_SUCCESS
+12-18 17:28:24.780  5083  5083 I ImeTracker: system_server:a3b93da4: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-18 17:28:24.887  5083  5111 I HWUI    : Davey! duration=1307ms; Flags=0, FrameTimelineVsyncId=22274, IntendedVsync=2081955494659, Vsync=2083072161281, InputEventId=0, HandleInputStart=2083078306743, AnimationStart=2083086733131, PerformTraversalsStart=2083134150915, DrawStart=2083134208540, FrameDeadline=2082138827985, FrameStartTime=2083075174792, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2083148383365, SyncStart=2083148424519, IssueDrawCommandsStart=2083148559028, SwapBuffers=2083193998998, FrameCompleted=2083262909287, DequeueBufferDuration=3026, QueueBufferDuration=878676, GpuCompleted=2083262909287, SwapBuffersCompleted=2083215663554, DisplayPresentTime=0, CommandSubmissionCompleted=2083193998998,
+12-18 17:28:25.026  5083  5088 W silkreverie.app: Suspending all threads took: 18.299ms
+12-18 17:28:25.104  5083  5088 I silkreverie.app: Background concurrent mark compact GC freed 3740KB AllocSpace bytes, 3(128KB) LOS objects, 49% free, 4956KB/9912KB, paused 20.006ms,3.422ms total 194.094ms
+12-18 17:28:25.243   990  1131 E FrameTracker: force finish cuj, time out: J<SPLASHSCREEN_EXIT_ANIM>
+12-18 17:28:25.487  5083  5083 W FrameTracker: Missed App frame:JANK_APPLICATION, 22274, 1262148081, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.silkreverie.app>
+12-18 17:28:25.538   659   901 D WifiClientModeImpl[72127:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-18 17:28:25.557   659   901 D WifiDataStall: tx tput in kbps: 11000
+12-18 17:28:25.557   659   901 D WifiDataStall: rx tput in kbps: 11000
+12-18 17:28:25.557   659   901 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-18 17:28:25.557   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:25.557   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:25.557   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:25.557   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:25.559   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:25.559   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:25.559   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:25.559   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:25.560   659   901 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 2111647328 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-18 17:28:25.561   659   901 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-18 17:28:25.561   659   901 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1205184476 RSSI -50 txSpeed -1
+12-18 17:28:25.561   659   901 D WifiClientModeImpl[72127:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3026] from screen [on:0 period:-1976391463] score=60
+12-18 17:28:26.871  5083  5083 I Choreographer: Skipped 70 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:26.876  5083  5083 D InsetsController: hide(ime(), fromIme=false)
+12-18 17:28:26.876  5083  5083 I ImeTracker: com.silkreverie.app:ff020d41: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-18 17:28:26.878  5083  5083 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=ImeCallback=ImeOnBackInvokedCallback@154731287 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@6d941f2
+12-18 17:28:26.971  1568  1568 I LatinIME: Starting input. Cursor position = -1,-1
+12-18 17:28:27.078   659  1267 I ImeTracker: system_server:516971b9: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-18 17:28:27.166   442   470 I netd    : tetherGetStats() -> {[]} <0.54ms>
+12-18 17:28:27.182  1568  1568 I ImeTracker: system_server:516971b9: onHidden
+12-18 17:28:27.203   659   690 I ImeTracker: system_server:d0e50403: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-18 17:28:27.767   659  2932 I ImeTracker: system_server:ce28cacb: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-18 17:28:27.771   659   689 I ImeTracker: system_server:ce28cacb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-18 17:28:27.929  5083  5083 I Choreographer: Skipped 49 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:27.954  5083  5111 I HWUI    : Davey! duration=2222ms; Flags=0, FrameTimelineVsyncId=22513, IntendedVsync=2084088827907, Vsync=2085255494527, InputEventId=0, HandleInputStart=2085266614650, AnimationStart=2085266619748, PerformTraversalsStart=2085283826117, DrawStart=2085287393345, FrameDeadline=2084105494573, FrameStartTime=2085263173720, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2085463254267, SyncStart=2085464786144, IssueDrawCommandsStart=2085465014009, SwapBuffers=2086203172693, FrameCompleted=2086313202977, DequeueBufferDuration=3859, QueueBufferDuration=318720, GpuCompleted=2086313202977, SwapBuffersCompleted=2086303333425, DisplayPresentTime=0, CommandSubmissionCompleted=2086203172693,
+12-18 17:28:27.979  5083  5083 I ImeTracker: system_server:d0e50403: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-18 17:28:28.566   659   901 D WifiClientModeImpl[72127:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-18 17:28:28.566   659   901 D WifiDataStall: tx tput in kbps: 11000
+12-18 17:28:28.566   659   901 D WifiDataStall: rx tput in kbps: 11000
+12-18 17:28:28.566   659   901 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-18 17:28:28.566   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:28.566   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:28.566   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:28.566   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:28.566   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:28.566   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:28.566   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:28.566   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:28.567   659   901 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 2111647328 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-18 17:28:28.567   659   901 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-18 17:28:28.567   659   901 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1205184476 RSSI -50 txSpeed -1
+12-18 17:28:28.567   659   901 D WifiClientModeImpl[72127:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3006] from screen [on:0 period:-1976388457] score=60
+12-18 17:28:29.307  5083  5083 W FrameTracker: Missed SF frame:JANK_COMPOSER, 22527, 1100316529, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.silkreverie.app>
+12-18 17:28:29.308  5083  5083 I Choreographer: Skipped 69 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:29.488  5083  5092 I HWUI    : Davey! duration=1336ms; Flags=0, FrameTimelineVsyncId=22696, IntendedVsync=2086538827809, Vsync=2087688827763, InputEventId=0, HandleInputStart=2087700594553, AnimationStart=2087700596104, PerformTraversalsStart=2087700794890, DrawStart=2087700834338, FrameDeadline=2086872161129, FrameStartTime=2087699753628, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2087750900106, SyncStart=2087750958340, IssueDrawCommandsStart=2087752183366, SwapBuffers=2087854859452, FrameCompleted=2087874957679, DequeueBufferDuration=3870, QueueBufferDuration=319716, GpuCompleted=2087874957679, SwapBuffersCompleted=2087865017335, DisplayPresentTime=0, CommandSubmissionCompleted=2087854859452,
+12-18 17:28:30.009  5083  5083 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+12-18 17:28:30.300  5083  5092 I HWUI    : Davey! duration=807ms; Flags=0, FrameTimelineVsyncId=22719, IntendedVsync=2087855494423, Vsync=2088388827735, InputEventId=0, HandleInputStart=2088403708171, AnimationStart=2088403709614, PerformTraversalsStart=2088404033043, DrawStart=2088404085534, FrameDeadline=2088155494411, FrameStartTime=2088400316989, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2088435730952, SyncStart=2088436257300, IssueDrawCommandsStart=2088436675183, SwapBuffers=2088635662632, FrameCompleted=2088663293632, DequeueBufferDuration=4516, QueueBufferDuration=956841, GpuCompleted=2088663293632, SwapBuffersCompleted=2088661003328, DisplayPresentTime=0, CommandSubmissionCompleted=2088635662632,
+12-18 17:28:31.575   659   901 D WifiClientModeImpl[72127:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-18 17:28:31.575   659   901 D WifiDataStall: tx tput in kbps: 11000
+12-18 17:28:31.576   659   901 D WifiDataStall: rx tput in kbps: 11000
+12-18 17:28:31.576   659   901 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-18 17:28:31.576   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:31.576   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:31.576   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:31.576   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:31.576   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:31.576   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:31.576   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:31.576   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:31.576   659   901 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 2111647328 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-18 17:28:31.576   659   901 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-18 17:28:31.576   659   901 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1205184476 RSSI -50 txSpeed -1
+12-18 17:28:31.576   659   901 D WifiClientModeImpl[72127:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3009] from screen [on:0 period:-1976385448] score=60
+12-18 17:28:31.950  5083  5083 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-18 17:28:31.950  5083  5083 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-18 17:28:32.341  5083  5088 I silkreverie.app: Background concurrent mark compact GC freed 4172KB AllocSpace bytes, 2(104KB) LOS objects, 49% free, 5576KB/10MB, paused 187us,8.380ms total 137.055ms
+12-18 17:28:32.847   659   776 I ImeTracker: com.silkreverie.app:2cee17c6: setFinished at PHASE_CLIENT_ANIMATION_CANCEL with STATUS_TIMEOUT
+12-18 17:28:32.943   659  2932 I system_server: AssetManager2(0x76ea2c1a4598) locale list changing from [] to [en-US]
+12-18 17:28:32.944   659  2932 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10151, packageName = null, attributionTag = null, token = android.os.Binder@46b128c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-18 17:28:32.995   990  1131 I ndroid.systemui: AssetManager2(0x76ea2c16a578) locale list changing from [] to [en-US]
+12-18 17:28:33.027   990  1140 D SplashScreenView: Build android.window.SplashScreenView{905dbc8 V.E...... ......ID 0,0-0,0}
+12-18 17:28:33.027   990  1140 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-18 17:28:33.027   990  1140 D SplashScreenView: Branding: view: android.view.View{525b461 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-18 17:28:33.048   517   517 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-18 17:28:33.050  5083  5083 D LifecycleMonitor: Lifecycle status change: com.silkreverie.app.MainActivity@599453f in: PAUSED
+12-18 17:28:33.050  5083  5083 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.silkreverie.app.MainActivity@599453f
+12-18 17:28:33.072   659   689 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10151, packageName = null, attributionTag = null, token = android.os.Binder@46b128c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-18 17:28:33.104   442   470 I netd    : tetherGetStats() -> {[]} <0.44ms>
+12-18 17:28:33.108   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.108   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.108   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.109   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.109   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.109   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.123   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.126   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.127   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.127   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.127   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.127   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.127   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.127   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.127   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.127   659   689 W IPCThreadState: Sending oneway calls to frozen process.
+12-18 17:28:33.138   445   445 D Zygote  : Forked child process 5123
+12-18 17:28:33.245  5123  5123 I everie.app.test: Late-enabling -Xcheck:jni
+12-18 17:28:33.319  5123  5123 I everie.app.test: Using CollectorTypeCMC GC.
+12-18 17:28:33.321  5123  5123 W everie.app.test: Unexpected CPU variant for x86: x86_64.
+12-18 17:28:33.321  5123  5123 W everie.app.test: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-18 17:28:33.396   526   538 I adbd    : jdwp connection from 5123
+12-18 17:28:33.410   990  1080 I ndroid.systemui: AssetManager2(0x76ea2c157fb8) locale list changing from [] to [en-US]
+12-18 17:28:33.416  5123  5123 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-18 17:28:33.557   659  2009 W system_server: Long monitor contention with owner android.anim (690) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:55) waiters=1 in com.android.server.wm.ActivityTaskManagerInternal$PreBindInfo com.android.server.wm.ActivityTaskManagerService$LocalService.preBindApplication(com.android.server.wm.WindowProcessController, android.content.pm.ApplicationInfo) for 122ms
+12-18 17:28:33.558   990  1080 I ndroid.systemui: AssetManager2(0x76ea2c14d6f8) locale list changing from [] to [en-US]
+12-18 17:28:33.719  5083  5083 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-18 17:28:33.826  1150  1362 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-18 17:28:33.856  5123  5123 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-18 17:28:33.960  5123  5123 D nativeloader: Configuring clns-9 for other apk /system/framework/android.test.mock.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~UnEKCCx7e2DEFTKEJyKqsA==/com.silkreverie.app.test-g3hSktOp4S_2t3vOew6e-A==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.silkreverie.app.test
+12-18 17:28:34.012  5123  5123 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-18 17:28:34.024  5123  5123 D nativeloader: Configuring clns-10 for other apk /system/framework/android.test.runner.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~UnEKCCx7e2DEFTKEJyKqsA==/com.silkreverie.app.test-g3hSktOp4S_2t3vOew6e-A==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.silkreverie.app.test
+12-18 17:28:34.143  5123  5123 D nativeloader: Configuring clns-11 for other apk /data/app/~~UnEKCCx7e2DEFTKEJyKqsA==/com.silkreverie.app.test-g3hSktOp4S_2t3vOew6e-A==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~UnEKCCx7e2DEFTKEJyKqsA==/com.silkreverie.app.test-g3hSktOp4S_2t3vOew6e-A==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.silkreverie.app.test
+12-18 17:28:34.148  5123  5123 D CompatChangeReporter: Compat change id reported: 202956589; UID 10151; state: ENABLED
+12-18 17:28:34.158  5123  5123 I everie.app.test: AssetManager2(0x76ea2c134d38) locale list changing from [] to [en-US]
+12-18 17:28:34.172  5123  5123 V GraphicsEnvironment: Currently set values for:
+12-18 17:28:34.175  5123  5123 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-18 17:28:34.175  5123  5123 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-18 17:28:34.176  5123  5123 V GraphicsEnvironment: com.silkreverie.app.test is not listed in per-application setting
+12-18 17:28:34.177  5123  5123 V GraphicsEnvironment: ANGLE allowlist from config:
+12-18 17:28:34.177  5123  5123 V GraphicsEnvironment: com.silkreverie.app.test is not listed in ANGLE allowlist or settings, returning default
+12-18 17:28:34.178  5123  5123 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-18 17:28:34.291  5123  5123 I everie.app.test: AssetManager2(0x76ea2c133438) locale list changing from [] to [en-US]
+12-18 17:28:34.331  5123  5123 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-18 17:28:34.468  5123  5123 D CompatChangeReporter: Compat change id reported: 279646685; UID 10151; state: ENABLED
+12-18 17:28:34.506  5123  5123 D CompatChangeReporter: Compat change id reported: 309578419; UID 10151; state: ENABLED
+12-18 17:28:34.516  5123  5123 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-18 17:28:34.584   659   901 D WifiClientModeImpl[72127:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-18 17:28:34.584   659   901 D WifiDataStall: tx tput in kbps: 11000
+12-18 17:28:34.584   659   901 D WifiDataStall: rx tput in kbps: 11000
+12-18 17:28:34.584   659   901 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-18 17:28:34.584   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:34.584   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:34.584   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:34.584   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:34.585   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:34.585   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:34.585   659   901 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-18 17:28:34.585   659   901 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-18 17:28:34.587   659   901 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 2111647328 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-18 17:28:34.587   659   901 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-18 17:28:34.587   659   901 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1205184476 RSSI -50 txSpeed -1
+12-18 17:28:34.587   659   901 D WifiClientModeImpl[72127:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3011] from screen [on:0 period:-1976382437] score=60
+12-18 17:28:34.652  5123  5123 D CompatChangeReporter: Compat change id reported: 352594277; UID 10151; state: ENABLED
+12-18 17:28:34.730  5123  5123 D CompatChangeReporter: Compat change id reported: 349153669; UID 10151; state: ENABLED
+12-18 17:28:34.796  5083  5083 D LifecycleMonitor: Lifecycle status change: com.silkreverie.app.MainActivity@599453f in: STOPPED
+12-18 17:28:34.804  5123  5123 W HWUI    : Unknown dataspace 0
+12-18 17:28:34.808  5083  5083 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.silkreverie.app.MainActivity@599453f
+12-18 17:28:34.893  5123  5139 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-18 17:28:34.932  5083  5083 D LifecycleMonitor: Lifecycle status change: com.silkreverie.app.MainActivity@599453f in: DESTROYED
+12-18 17:28:34.932  5083  5083 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-18 17:28:34.938   442   470 I netd    : tetherGetStats() -> {[]} <7.08ms>
+12-18 17:28:34.967  5123  5139 I EGL_emulation: Opening libGLESv2_emulation.so
+12-18 17:28:35.002  5083  5102 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@5c47129]
+12-18 17:28:35.006  5083  5083 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@a1fd475
+12-18 17:28:35.010  5083  5083 D ViewRootImpl: Skipping stats log for color mode
+12-18 17:28:35.012   659   735 I ImeTracker: system_server:b9a59e8d: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-18 17:28:35.027   659   689 I ImeTracker: system_server:b9a59e8d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-18 17:28:35.099  5083  5102 I TestRunner: finished: registerLoginAddToCartAndSubmitOrder(com.silkreverie.app.CoreFlowInstrumentedTest)
